@@ -1,6 +1,6 @@
 0. nosetests tests
-1. `hep_ml.__version__`
-2. setup.py version
+1. Update the changelog with the version.
+2. Create a tag with the version (needed for automatic versioning)
 2. activate `venv` with local installation
 3. `. builddocs.sh` will publish new version of docs
 3. push everything 
